@@ -12,7 +12,7 @@
 | ORM | MyBatis（XML + 注解） | 2.2.0 |
 | 数据库 | MySQL + Druid 连接池 | Druid 1.2.1 |
 | 分页 | PageHelper | 1.3.0 |
-| 缓存 | Redis（自研 CacheClient：空值缓存防穿透 + 互斥锁防击穿） | 随 SpringBoot |
+| 缓存 | Redis（封装 CacheClient：空值缓存防穿透 + 互斥锁防击穿） | 随 SpringBoot |
 | 消息队列 | RabbitMQ（延迟消息：订单超时自动取消） | 随 SpringBoot |
 | 认证 | JWT（jjwt） | 0.9.1 |
 | 实时通信 | WebSocket（来单提醒 / 催单） | 随 SpringBoot |
